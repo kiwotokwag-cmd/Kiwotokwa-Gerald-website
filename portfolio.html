@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio | Personal Brand</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portifolio.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DEV<span>PORTFOLIO</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button type="button" class="burger" aria-label="Open menu" aria-expanded="false">
+            <span class="line1"></span>
+            <span class="line2"></span>
+            <span class="line3"></span>
+        </button>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <h1>Web Developer <span class="highlight"></span></h1>
+                <p>Hi, I am Kiwotokwa Gerald, a Software developer and digital designer specializing in functional, modern web solutions.</p>
+                <div class="hero-btns">
+                    <a href="#portfolio" class="btn primary">View work</a>
+                    <a href="#contact" class="btn secondary">Let’s talk</a>
+                    <!-- Put your CV PDF file at assets/Kiwotokwa-Gerald-CV.pdf -->
+                    <a href="cv.pdf" class="btn secondary" download="Kiwotokwa-Gerald-CV.pdf">Download CV</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section section-about">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+            <div class="about-photo-wrap">
+                <!-- Swap src to your real passport-style photo (e.g. assets/passport-photo.jpg) -->
+                <img src="kiwotokwa.JPG" alt="Portrait" class="passport-photo" width="320" height="400">
+            </div>
+            <div class="about-copy">
+                <p class="about-lead">I build reliable systems and clear interfaces—focused on maintainability and the people who use the product.</p>
+                <p>From data-heavy backends to polished front ends, I care about structure, performance, and honest communication. If you’d like to collaborate, reach out below.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <h2 class="section-title">Featured projects</h2>
+        <div class="portfolio-grid">
+            <article class="project-card">
+                <div class="project-img">
+                    <img src="logo13.png" alt="Marketplace App logo" class="project-logo">
+                </div>
+                <div class="project-info">
+                    <h3>Marketplace app</h3>
+                    <p>A livestock trading platform being under development with Java and XML.</p>
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>Firebase</span>
+                    </div>
+                    <a href="#" class="read-more">View project →</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-img">
+                    <img src="logo.png" alt="GTTF Uganda logo" class="project-logo">
+                </div>
+                <div class="project-info">
+                    <h3>GTTF UGANDA </h3>
+                    <p>Taekwondo organisation focusing on student's fitness and discipline. It operates in schools across Uganda and currently operational in schools around Kampala. When done with development,i will inform you here.</p>
+                    <div class="tags">
+                     <span>Firebase</span>
+                        <span>CSS</span>
+                        
+        
+                    </div>
+                    <a href="#" class="read-more">View project →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact" class="section section-contact">
+        <div class="contact-container">
+            <h2 class="section-title section-title--light">Get in touch</h2>
+            <form id="contact-form" class="contact-form">
+                <input type="text" name="name" placeholder="Name" required autocomplete="name">
+                <input type="email" name="email" placeholder="Email" required autocomplete="email">
+                <textarea name="message" placeholder="Your message" rows="5" required></textarea>
+                <button type="submit" class="btn primary">Send message</button>
+            </form>
+            <div class="contact-details">
+                <h3>Contact details</h3>
+                <ul class="contact-list">
+                    <li><span class="contact-icon" aria-hidden="true">☎</span><span class="sr-only">Phone</span> <a href="tel:+256790587197">+256 790 587 197</a></li>
+                    <li><span class="contact-icon" aria-hidden="true">✉</span><span class="sr-only">Email</span> <a href="mailto:kiwotokwag@gmail.com">kiwotokwag@gmail.com</a></li>
+                    <li><span class="contact-icon" aria-hidden="true">ⓕ</span><span class="sr-only">Facebook</span> <a href="https://www.facebook.com/search/top?q=Prince%20K-Wots" target="_blank" rel="noopener noreferrer">facebook.com/Prince K-Wots</a></li>
+                    <li><span class="contact-icon" aria-hidden="true">◉</span><span class="sr-only">WhatsApp</span> <a href="https://wa.me/256751207228" target="_blank" rel="noopener noreferrer">wa.me/256751207228</a></li>
+                    <li><span class="contact-icon" aria-hidden="true">in</span><span class="sr-only">LinkedIn</span> <a href="https://linkedin.com/in/prince-k-wots-38879b352" target="_blank" rel="noopener noreferrer">linkedin.com/in/prince-k-wots-38879b352</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
